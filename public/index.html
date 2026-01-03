@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dobre Bity 🎵</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- Pływający Player -->
+<section class="player">
+  <h2>Player 🎧</h2>
+  <audio id="radioPlayer" src="/stream" controls autoplay></audio>
+  <button id="playPauseBtn">⏸️</button>
+</section>
+
+<!-- Przyciski otwierające modale -->
+<div class="tab-buttons">
+  <button data-modal="shoutoutsModal">Pozdrowienia</button>
+  <button data-modal="scheduleModal">Ramówka</button>
+</div>
+
+<!-- Modal Pozdrowienia -->
+<div id="shoutoutsModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Pozdrowienia 💌</h2>
+    <p>Wysyłamy pozdrowienia dla wszystkich słuchaczy!</p>
+  </div>
+</div>
+
+<!-- Modal Ramówka -->
+<div id="scheduleModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Ramówka 🕒</h2>
+    <ul>
+      <li>08:00 - 10:00: Poranne Bity</li>
+      <li>10:00 - 12:00: Chillout & LoFi</li>
+      <li>12:00 - 14:00: Pop Hits</li>
+    </ul>
+  </div>
+</div>
+
+  <!-- Stopka -->
+  <footer>
+  <p>&copy; 2023-2026 Radio Dobre Bity. Wszystkie prawa zastrzeżone.</p>
+  <div class="socials">
+    <a href="https://www.youtube.com/@kajamikoajczyk754" target="_blank">YouTube</a> | 
+    <a href="https://www.facebook.com/profile.php?id=100063611435687" target="_blank">Facebook</a>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

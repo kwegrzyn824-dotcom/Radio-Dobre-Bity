@@ -1,0 +1,90 @@
+
+/* --- Tło i body --- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  text-align: center;
+  background: url('logo.png') center/cover no-repeat fixed; /* logo jako tło */
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* cała wysokość ekranu */
+}
+
+/* Sekcje strony */
+section {
+  padding: 80px 20px 120px; /* dolny padding większy, żeby nie zasłaniał player */
+  flex: 1; /* pozwala sekcjom rosnąć */
+}
+
+/* Player wyśrodkowany na środku ekranu */
+.player {
+  position: fixed;
+  top: 50%;           /* środek w pionie */
+  left: 50%;          /* środek w poziomie */
+  transform: translate(-50%, -50%); /* dokładne wyśrodkowanie */
+  background: rgba(0, 0, 0, 0.5);   /* półprzezroczyste tło */
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,255,170,0.5);
+  z-index: 1000;      /* nad tłem */
+  max-width: 400px;   /* szerokość playera */
+  width: 90%;         /* responsywnie */
+  text-align: center;
+}
+
+/* Przycisk Play/Pause */
+#playPauseBtn {
+  margin-top: 10px;
+  padding: 10px 25px;
+  font-size: 1.2em;
+  background: linear-gradient(135deg,#ff0044,#00ffaa);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0,255,170,0.5);
+  transition: transform 0.2s;
+}
+
+#playPauseBtn:hover {
+  transform: scale(1.1);
+}
+
+/* Canvas dla VU */
+#vuMeter {
+  display: block;
+  margin: 5px auto;
+  border-radius: 5px;
+  background: rgba(0,0,0,0.3);
+}
+
+/* Play/Pause */
+#playPauseBtn {
+  margin-top: 5px;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  background: linear-gradient(135deg,#ff0044,#00ffaa);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Stopka przyklejona do dołu */
+footer {
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+  color: #aaa;
+  margin-top: auto; /* przesuwa stopkę na dół */
+  text-align: center;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+footer .socials a {
+  color: #ff4081;
+  margin: 0 10px;
+  text-decoration: none;
+}
